@@ -8,4 +8,5 @@ test("task2" , async ({page})=>{
     await page.locator(".login-button").click() ;
     let error = await page.locator(".validation-summary-errors"); 
     await expect(error).toContainText("The credentials provided are incorrect"); 
+    await expect(error).toBeVisible() ; 
 })

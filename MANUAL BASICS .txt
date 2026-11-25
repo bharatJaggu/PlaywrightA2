@@ -1,0 +1,97 @@
+manual testing 
+
+SDLC --> QA / QC / QE 
+V MODEL 
+AGILE MODEL 
+
+TEST PYRAMID 
+
+V MODEL --> STATIC TESTING / DYNAMIC TESTING 
+
+FUNCTIONAL TESTING 
+1.Object properties testing 
+2.link testing 
+	a.internal links 
+	b.external links 
+3.visual testing 
+4.gui testing 
+5.error testing 
+6.recovery testing 
+7.sessions and storage testing 
+8.sanity check / garbage testing 
+
+non functional testing 
+1.performance testing 
+	a.load testing 
+	b.stress testing 
+	c.volume testing 
+	d.spike testing 
+	e.soak testing 
+2.security testing 
+3.database testing 
+4.compatability 
+5.hardware testing 
+
+
+requirement 
+1. smoke testing ( build stability testing ) 
+2. system testing ( reg , functional , end to end ) 
+3.sanity testing 
+
+SCRUM ( 100 % ) --> EMPERICISIM , ADAPTION , INSPECTION
+SCRUM TEAM --> 10 OR FEW 
+SCRUM TEAM MEMBERS ->SCRUM MASTER , PRODUCT OWNER , DEVELOPER 
+SPRINT PLANNING --> 8 HRS 
+SPRINT GOAL -> 
+DAILY SCRUM -> 15 MINUTES 
+SPRINT REVIEW ->
+SPRINT RETROSPECTIVE -> 
+----------------------------------------------------------
+AUTOMATION TESTING 
+PLAYWRIGHT / SEL
+1.AUTO WAITS 
+2.CROSS BROWSER TESTING 
+3.PARALLEL TESTING 
+4.PLAYWRIGHT ITSELF IS A FRAMEWORK 
+5.PLAYWRIGHT-BDD 
+6.AI INTEGRATION 
+7.MCP SERVER 
+8.ERROR PROMPTS 
+----------------------------------------------------------------
+user name - playwrite 
+password - 2k26@PLAY
+--------------------------------------------------------------
+Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
+
+VS CODE 
+-->  npm init playwright@latest 
+----------------------------------------------------------------
+tests 
+
+extension --> spec.language 
+
+test.spec.js 
+--------------------------------------------------------
+syntax to launch browser using page fixture 
+
+import playwright 
+
+import { test } from "@playwright/test"  ( rec ) 
+
+const {test} = require("@playwright/test") 
+
+test(title , async ({page})=>{
+
+
+}) 
+
+
+
+
+	
+
+
+
+
+
+

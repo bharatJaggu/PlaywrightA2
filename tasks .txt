@@ -1,0 +1,97 @@
+playwright tasks 
+task 1 
+1.navigate to url "https://demowebshop.tricentis.com/" 
+2.click on login link 
+3.verify whether the loaded page has url "https://demowebshop.tricentis.com/login" 
+
+task 2 
+1.navigate to url "https://demowebshop.tricentis.com/"
+2.click on login link 
+3.enter valid user name and wrong password 
+4.click on login button
+5.check whether this error message is displayed 
+"The credentials provided are incorrect" 
+
+task 3 
+1.navigate to url "https://demowebshop.tricentis.com/"
+2.click on login link 
+3.enter valid user name and password 
+4.click on login button 
+5.check whether the logout button visible or not 
+
+Task 4 
+1.navigate to url "https://testautomationpractice.blogspot.com/" 
+2.in the country drop down select india 
+3.add hard wait of 5 seconds 
+
+finished 
+--------------
+browser launching 
+css locators 
+modern locators 
+upload files 
+screen shot 
+code gen 
+double click ()
+click ()
+assertions 
+press sequentially()
+fill()
+selectOption() 
+filter() 
+
+to do 
+---------------------------------------------
+1.alert handling 
+a.simple alerts 
+b.confirmation alert 
+c.prompt alert 
+
+syntax 
+page.on("dialog" , (dialog)=>{
+	dialog.accept() / dismiss() 
+})
+-------------------------------------------------
+2.drag and drop 
+
+a. source and destination method 
+await source.dragTo(destination) ; 
+
+b. dragAndDrop() 
+await page.dragAndDrop(source , destination) ; 
+
+c.mouse actions 
+hover() 
+up() 
+down() 
+--------------------------------------
+3.mouse actions 
+
+1.click () 
+2.dblclick() 
+3.up() 
+4.down
+5.hover() 
+6.selectOption() 
+7.check() 
+-----------------------------------------------
+4.keyboard actions 
+5.visual testing 
+child page handling 
+multiple windows handling 
+frame handling 
+6.page object model 
+7.data driven testing 
+8.faker data creation 
+9.hybrid frame work 
+10.jenkins integration ( ci | cd )
+11.ai prompting 
+12.ai based testing using mcp servers 
+---------------------------------------------------
+test execution control 
+1.skip --> when ever the TE knows that the test is correct and complete and does not want to execute 
+2.only --> when ever the TE wants to execute a particular test 
+3.fixme --> when ever the TE know that the written test is not complete or has bugs in the test written 
+---------------------------------------------------------
+
+

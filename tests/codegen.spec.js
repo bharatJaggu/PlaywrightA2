@@ -1,0 +1,32 @@
+import { test, expect } from '@playwright/test';
+
+test('test @endToEnd', async ({ page }) => {
+  await page.goto('https://demowebshop.tricentis.com/');
+  await page.getByRole('link', { name: 'Log in' }).click();
+  await page.getByRole('textbox', { name: 'Email:' }).fill('bharat1234@gmail.com');
+  await page.getByRole('textbox', { name: 'Password:' }).click();
+  await page.getByRole('textbox', { name: 'Password:' }).fill('Bharat@123');
+  await page.getByRole('button', { name: 'Log in' }).click();
+  await page.getByRole('link', { name: 'Books' }).first().click();
+  await page.locator('#products-orderby').selectOption('https://demowebshop.tricentis.com/books?orderby=11');
+  await page.goto('https://demowebshop.tricentis.com/books?orderby=11');
+  await page.locator('#products-pagesize').selectOption('https://demowebshop.tricentis.com/books?orderby=11&pagesize=12');
+  await page.goto('https://demowebshop.tricentis.com/books?orderby=11&pagesize=12');
+  await page.locator('#products-viewmode').selectOption('https://demowebshop.tricentis.com/books?orderby=11&pagesize=12&viewmode=list');
+  await page.goto('https://demowebshop.tricentis.com/books?orderby=11&pagesize=12&viewmode=list');
+  await page.getByRole('button', { name: 'Add to cart' }).nth(2).click();
+  await page.getByRole('link', { name: 'Shopping cart (78)' }).click();
+  await page.getByText('I agree with the terms of').click();
+  await page.locator('#termsofservice').check();
+  await expect(page.locator('#termsofservice')).toBeChecked();
+  await page.getByRole('button', { name: 'Checkout' }).click();
+  await page.getByRole('button', { name: 'Continue' }).click();
+  await page.getByRole('checkbox', { name: 'In-Store Pickup' }).check();
+  await page.getByRole('button', { name: 'Continue' }).click();
+  await page.getByRole('radio', { name: 'Check / Money Order (5.00)' }).check();
+  await page.getByRole('button', { name: 'Continue' }).click();
+  await page.getByRole('button', { name: 'Continue' }).click();
+  await page.getByRole('button', { name: 'Confirm' }).click();
+  await page.getByText('Your order has been').click();
+  await page.getByRole('button', { name: 'Continue' }).click();
+});
